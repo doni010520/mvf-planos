@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Monte seu plano | MVF NET</title>
+  <meta name="description" content="Escolha onde você mora, a velocidade e os adicionais e veja na hora quanto fica o seu plano de internet MVF NET.">
+  <meta name="theme-color" content="#0a3560">
+  <meta property="og:title" content="Monte seu plano | MVF NET">
+  <meta property="og:description" content="Internet MVF NET do seu jeito. Veja na hora quanto fica.">
+  <meta property="og:image" content="img/icon-192.png">
+  <link rel="icon" href="img/icon-192.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preload" href="fonts/Inter-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="topo-in">
+      <img src="img/logo-mvf.png" alt="MVF NET" class="logo" width="48" height="48">
+      <a class="topo-bt" id="topo-zap" href="#">Falar com a MVF</a>
+    </div>
+  </header>
+
+  <section class="heroi">
+    <div class="heroi-txt">
+      <p class="pre">MVF NET</p>
+      <h1>Internet do <em>seu jeito</em></h1>
+      <p class="lead">Escolha onde você mora, a velocidade e o que mais quiser. O preço aparece na hora.</p>
+    </div>
+    <div class="heroi-arte" aria-hidden="true">
+      <svg viewBox="0 0 200 200">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4fd1ff"/><stop offset="1" stop-color="#0077d9"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd25a"/><stop offset="1" stop-color="#ff9f1c"/></linearGradient>
+        </defs>
+        <circle cx="100" cy="100" r="92" fill="url(#g1)" opacity=".16"/>
+        <circle cx="100" cy="100" r="70" fill="url(#g1)" opacity=".22"/>
+        <path class="onda o3" d="M38 92a88 88 0 0 1 124 0" />
+        <path class="onda o2" d="M58 112a60 60 0 0 1 84 0" />
+        <path class="onda o1" d="M78 132a32 32 0 0 1 44 0" />
+        <circle cx="100" cy="152" r="10" fill="url(#g2)"/>
+      </svg>
+    </div>
+    <ul class="selos">
+      <li><span class="ic" data-ic="ferramenta"></span>Instalação sem taxa</li>
+      <li><span class="ic" data-ic="wifi"></span>Wi-Fi grátis</li>
+      <li><span class="ic" data-ic="tv"></span>App MVF TV</li>
+    </ul>
+  </section>
+
+  <main class="caixa">
+    <div class="fita" aria-hidden="true">Monte o seu!</div>
+    <div class="barra" aria-hidden="true"><span id="barra"></span></div>
+    <ol class="etapas" id="etapas" aria-label="Etapas">
+      <li><button type="button" data-ir="1"><span>1</span>Cidade</button></li>
+      <li><button type="button" data-ir="2"><span>2</span>Velocidade</button></li>
+      <li><button type="button" data-ir="3"><span>3</span>Adicionais</button></li>
+      <li><button type="button" data-ir="4"><span>4</span>Seu plano</button></li>
+    </ol>
+
+    <section class="painel" data-etapa="1" aria-labelledby="t1">
+      <h2 id="t1">Onde você mora?</h2>
+      <p class="dica">Os planos mudam de um lugar para outro.</p>
+      <div class="grade-cid" id="regioes"></div>
+    </section>
+
+    <section class="painel" data-etapa="2" aria-labelledby="t2" hidden>
+      <h2 id="t2">Qual velocidade você quer?</h2>
+      <p class="dica">Toque na velocidade para ver o que vem com ela.</p>
+      <p class="tag-lugar" id="tag-lugar"></p>
+      <div class="grade-mega" id="megas"></div>
+      <div class="vem" id="vem" hidden></div>
+      <div class="acoes">
+        <button type="button" class="bt-sec" data-ir="1">Voltar</button>
+        <button type="button" class="bt" id="ir-adicionais" disabled>Continuar</button>
+      </div>
+    </section>
+
+    <section class="painel" data-etapa="3" aria-labelledby="t3" hidden>
+      <h2 id="t3">Quer somar mais alguma coisa?</h2>
+      <p class="dica">Marque se quiser. Se não, é só ver o seu plano.</p>
+      <div class="lista-ad" id="adicionais"></div>
+      <div class="acoes">
+        <button type="button" class="bt-sec" data-ir="2">Voltar</button>
+        <button type="button" class="bt" id="simular">Ver meu plano</button>
+      </div>
+    </section>
+
+    <section class="painel" data-etapa="4" aria-labelledby="t4" hidden>
+      <h2 id="t4" class="centro">Seu plano está pronto</h2>
+      <div id="resultado"></div>
+    </section>
+  </main>
+
+  <section class="contato">
+    <h2>Fale com a MVF NET</h2>
+    <p>Tire dúvidas ou contrate com a nossa central de vendas.</p>
+    <a class="cartao-ctt" id="ctt-zap" href="#">
+      <span class="ic grande" data-ic="zap"></span>
+      <span><strong>Central de vendas</strong><span id="ctt-fone"></span></span>
+    </a>
+  </section>
+
+  <footer class="rodape">
+    <p>Valores por mês. A instalação depende da viabilidade técnica no seu endereço. Os preços podem mudar; a equipe confirma todas as condições na contratação.</p>
+    <p>MVF NET</p>
+  </footer>
+
+  <script src="planos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
