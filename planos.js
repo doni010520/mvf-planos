@@ -14,6 +14,7 @@
     wifi: { nome: 'Wi-Fi grátis', icone: 'wifi' },
     tv: { nome: 'App MVF TV', desc: '+290 canais', icone: 'tv' },
     gas: { nome: '12% off no gás', desc: 'botijão Ultragaz', icone: 'gas' },
+    livros: { nome: 'Digilivro e Audiolivros', icone: 'livro' },
     brinde: { nome: 'Brinde exclusivo', icone: 'presente' }
   };
 
@@ -23,9 +24,9 @@
       id: 'cidade',
       lugares: ['Iguaí', 'Ibicuí', 'Nova Canaã'],
       planos: [
-        { mega: 200, preco: 59.99, inclui: ['fibra', 'instalacao', 'wifi', 'tv', 'gas'] },
-        { mega: 400, preco: 69.99, inclui: ['fibra', 'instalacao', 'wifi', 'tv', 'gas'] },
-        { mega: 700, preco: 99.99, inclui: ['fibra', 'instalacao', 'wifi', 'tv', 'gas'] }
+        { mega: 200, preco: 59.99, inclui: ['fibra', 'instalacao', 'wifi', 'tv', 'gas', 'livros'] },
+        { mega: 400, preco: 69.99, inclui: ['fibra', 'instalacao', 'wifi', 'tv', 'gas', 'livros'] },
+        { mega: 700, preco: 99.99, inclui: ['fibra', 'instalacao', 'wifi', 'tv', 'gas', 'livros'] }
       ]
     },
     {
@@ -33,9 +34,9 @@
       detalhe: 'Distrito de Iguaí',
       lugares: ['Ibiporanga', 'Iguaibi', 'Altamira', 'Palmeirinha'],
       planos: [
-        { mega: 50, preco: 49.90, inclui: ['tv'] },
-        { mega: 100, preco: 69.90, inclui: ['tv', 'gas'] },
-        { mega: 200, preco: 99.90, inclui: ['tv', 'gas', 'brinde'] }
+        { mega: 50, preco: 49.90, inclui: ['tv', 'livros'] },
+        { mega: 100, preco: 69.90, inclui: ['tv', 'gas', 'livros'] },
+        { mega: 200, preco: 99.90, inclui: ['tv', 'gas', 'brinde', 'livros'] }
       ]
     },
     {
@@ -44,9 +45,9 @@
       lugares: ['Firmino Alves', 'Rio do Meio'],
       aviso: 'Atendimento só na zona urbana.',
       planos: [
-        { mega: 200, preco: 59.99, inclui: ['gas'] },
-        { mega: 400, preco: 69.99, inclui: ['tv', 'gas'] },
-        { mega: 800, preco: 99.99, inclui: ['tv', 'gas'] }
+        { mega: 200, preco: 59.99, inclui: ['gas', 'livros'] },
+        { mega: 400, preco: 69.99, inclui: ['tv', 'gas', 'livros'] },
+        { mega: 800, preco: 99.99, inclui: ['tv', 'gas', 'livros'] }
       ]
     }
   ];
